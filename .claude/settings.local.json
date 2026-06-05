@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/plugin install *)",
+      "Bash(git clone *)",
+      "Bash(npx skills *)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "WebSearch",
+      "Bash(curl *)",
+      "Bash(wget *)",
+      "Bash(npx tsx *)",
+      "Bash(git config *)"
+    ]
+  }
+}

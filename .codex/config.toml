@@ -1,0 +1,8 @@
+approval_policy = "on-request"
+sandbox_mode = "danger-full-access"
+[shell_environment_policy]
+inherit = "core"
+
+[shell_environment_policy.set]
+HTTP_PROXY = "http://127.0.0.1:7890"
+HTTPS_PROXY = "http://127.0.0.1:7890"

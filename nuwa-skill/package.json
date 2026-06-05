@@ -1,0 +1,24 @@
+{
+  "name": "nuwa-skill",
+  "version": "1.0.0",
+  "description": "A powerful skill for creating and managing AI agent capabilities",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "skill",
+    "nuwa",
+    "automation"
+  ],
+  "author": "Nuwa Team",
+  "license": "MIT",
+  "dependencies": {
+    "yaml": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
